@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vitória Sobreira | Links</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #6c63ff, #4834d4);
+      color: white;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 400px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 40px 25px;
+      text-align: center;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    }
+
+    .profile-img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 15px;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .link-btn {
+      text-decoration: none;
+      color: white;
+      background: rgba(255,255,255,0.15);
+      padding: 16px;
+      border-radius: 14px;
+      font-size: 18px;
+      font-weight: bold;
+      transition: 0.3s ease;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .link-btn:hover {
+      background: white;
+      color: #4834d4;
+      transform: translateY(-3px);
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 13px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Troque pela URL direta da sua foto -->
+    <img 
+      class="profile-img"
+      src="https://media.licdn.com/dms/image/D4D03AQFh7Hq7x0X0kA/profile-displayphoto-shrink_800_800/0/1693246800000?e=2147483647&v=beta&t=example"
+      alt="Vitória Sobreira"
+    />
+
+    <h1>Vitória Sobreira</h1>
+
+    <p>
+      Desenvolvedora • Currículo Profissional • Portfólio
+    </p>
+
+    <div class="links">
+
+      <a 
+        class="link-btn"
+        href="https://github.com/VitoriasSobreira"
+        target="_blank"
+      >
+        GitHub
+      </a>
+
+      <a 
+        class="link-btn"
+        href="https://www.linkedin.com/in/vitoria-sobreira-654696230/"
+        target="_blank"
+      >
+        LinkedIn
+      </a>
+
+    </div>
+
+    <div class="footer">
+      © 2026 Vitória Sobreira
+    </div>
+
+  </div>
+
+</body>
+</html>
